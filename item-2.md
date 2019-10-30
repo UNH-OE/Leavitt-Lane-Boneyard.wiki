@@ -1,1 +1,1 @@
-item 2 descip and pic![](C:\Users\jcahern\Pictures\images.jpg)
+item 2 descip and pic
