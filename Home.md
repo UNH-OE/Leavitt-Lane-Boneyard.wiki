@@ -1,1 +1,1 @@
-Welcome to the Leavitt-Lane-Boneyard wiki!
+Welcome to the COEL Inventory!
