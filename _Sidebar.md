@@ -1,4 +1,4 @@
-* [Equipment Storage](https://github.com/UNH-OE/COEL-Equipment-Inventory/wiki)
+* [Equipment Storage](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki)
   * [Chase Highbay 108](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-108)
     * [[item 1]]
   * [Chase Small Highbay 184](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-184)
