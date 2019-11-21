@@ -1,6 +1,6 @@
 * [Equipment Storage](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki)
   * [Chase Highbay 108](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-108)
-    * [[item 1]]
+    * [[green trunk]]
   * [Chase Small Highbay 184](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-184)
     * [[item 1]]
   * [Chase Boneyard](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-Boneyard)
