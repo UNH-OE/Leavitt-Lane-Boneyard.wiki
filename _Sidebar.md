@@ -1,6 +1,7 @@
 * [Equipment Storage](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki)
   * [Chase Highbay 108](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-108)
-    * [[green trunk]]
+    * [[green trunk (1)]]
+    * [[green trunk (2)]]
     * [[moorings]]
     * [[white floats]]
     * [[grey trunk]]
