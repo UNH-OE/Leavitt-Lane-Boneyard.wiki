@@ -7,6 +7,7 @@
     * [[grey trunk]]
     * [[marine shackles]]
     * [[large endcaps]]
+    * [[black hard plastic cases]]
   * [Chase Small Highbay 184](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-184)
     * [[item 1]]
   * [Chase Boneyard](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-Boneyard)
