@@ -4,4 +4,4 @@ Owner: unknown
 
 Location: second shelf from the bottom of highbay shelves facing lg. tank
 
-additional notes: inside trunk are miscellaneous parts and hardware
+Additional notes: inside trunk are miscellaneous parts and hardware
