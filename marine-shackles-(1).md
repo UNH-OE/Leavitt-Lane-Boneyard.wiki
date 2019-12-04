@@ -2,4 +2,6 @@
 
 Owner: unknown
 
-Location: in a black crate on shelves in highbay facing lg. tank
+Location: in a black crate on second shelf from the bottom of shelves in highbay facing lg. tank
+
+Additional notes: shackles are smaller than those found in **marine shackles (2)**
