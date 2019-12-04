@@ -2,4 +2,4 @@
 
 Owner: unknown
 
-Location: highbay shelves facing lg. tank
+Location: second shelf from bottom of highbay shelves facing lg. tank
