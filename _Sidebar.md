@@ -25,6 +25,15 @@
     * [[item 7]]
   * [Chase Small Highbay 184](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-184)
     * [[item 1]]
+    * [[item 2]]
+    * [[item 3]]
+    * [[item 4]]
+    * [[item 5]]
+    * [[item 6]]
+    * [[item 7]]
+    * [[item 8]]
+    * [[item 9]]
+    * [[item 10]]
   * [Chase Boneyard](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Chase-Boneyard)
     * [[item 1]]
   * [Leavitt Lane Boneyard](https://github.com/UNH-OE/Leavitt-Lane-Boneyard/wiki/Leavitt-Lane-Boneyard)
